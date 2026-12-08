@@ -21,11 +21,11 @@ official_link: "https://bugcrowd.com/submissions/e8471382-6e56-4e74-b4e2-ff20279
   </div>
 
   <div class="bounty-content">
-    <h2>🎯 Vulnerability Summary</h2>
+    <h2>Vulnerability Summary</h2>
     <p>We identified a Reflected Cross-Site Scripting (XSS) vulnerability on the public-facing domain <code>[REDACTED].nfl.com</code>. The vulnerability resides in the search results page URL fragment (<code>?q=</code>) parameter, which improperly processes user-supplied input without adequate sanitization.</p>
 
     <hr>
-    <h2>🛠️ Proof of Concept Payloads</h2>
+    <h2>Proof of Concept Payloads</h2>
     
     <h3>HTML Injection</h3>
     <p>The first thing we tried in the search field was a simple HTML injection:</p>
@@ -44,7 +44,7 @@ official_link: "https://bugcrowd.com/submissions/e8471382-6e56-4e74-b4e2-ff20279
     <img src="/assets/images/e8471382-6e56-4e74-b4e2-ff20279371ff/7b0e77b3db46e0d8de3558376f153ed0.png" alt="Exfiltration Result">
 
     <hr>
-    <h2>🤝 Collaboration Details</h2>
+    <h2>Collaboration Details</h2>
     <p>This research was conducted in a joint effort with the following researchers:</p>
     <div class="collab-grid">
       <div class="collab-card">

@@ -1,11 +1,11 @@
-# 🛡️ Bug Bounty Portfolio
+# Bug Bounty Portfolio
 
 This repository contains my bug bounty reports.
 
-### 🌐 Live Portfolio
+## Live Portfolio
 You can view the live portfolio at: **[connordev1337.github.io](https://connordev1337.github.io)**
 
-### 📁 Project Structure
+## Project Structure
 - `index.md`: Main entry point (English).
 - `index_es.md`: Spanish version of the portfolio.
 - `bounties/`: Detailed write-ups for resolved vulnerabilities.

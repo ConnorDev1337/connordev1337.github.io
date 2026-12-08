@@ -127,6 +127,6 @@ title: ConnorDev | Bug Bounty Portfolio
   </div>
 
   <footer>
-    <p>© 2026 ConnorDev | Research conducted under ethical disclosure guidelines.</p>
+    <p>&copy; 2026 ConnorDev | Research conducted under ethical disclosure guidelines.</p>
   </footer>
 </div>
